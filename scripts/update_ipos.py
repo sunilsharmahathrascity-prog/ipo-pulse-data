@@ -275,6 +275,17 @@ def merge_records(existing_items: list[dict[str, Any]], incoming: list[dict[str,
             # Skip unconfirmed zero-price placeholder rows without dates
             if rec.get("priceHigh") is None and rec.get("openDate") is None and not rec.get("issueSizeCr"):
                 continue
+            # Skip stale historical IPOs that listed more than 30 days ago
+            if rec.get("listingDate"):
+                try:
+                    ld = datetime.strptime(rec["listingDate"], "%Y-%m-%d").replace(tzinfo=IST)
+                    if (datetime.now(IST) - ld).days > 30:
+                        continue
+                except ValueError:
+                    pass
+            # Skip rows with no price band AND no upcoming open date
+            if rec.get("priceHigh") is None and rec.get("openDate") is None:
+                continue
             new_id = f"{slugify(rec['name'])}-{datetime.now(IST).year}"
             target = {
                 "id": new_id,
