@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "segmentFilter": "mainboard",
-  "updatedAt": "2027-01-01T12:03:37Z",
-  "updatedLabel": "1 Jan 2027, 05:33 PM IST",
+  "updatedAt": "2027-01-01T13:27:53Z",
+  "updatedLabel": "1 Jan 2027, 06:57 PM IST",
   "sources": [
     "spectrumz00-open-gmp",
     "ipo4u.in",
@@ -82,7 +82,7 @@
       "ofsCr": 29.64,
       "listingPrice": null,
       "gmp": 0.0,
-      "gmpUpdatedLabel": "1 Jan, 05:33 PM IST (ipo4u.in)",
+      "gmpUpdatedLabel": "1 Jan, 06:57 PM IST (ipo4u.in)",
       "gmpNote": "Flat grey market quote (ipo4u.in / theipolist.in).",
       "gmpHistory": [
         {
@@ -199,7 +199,7 @@
       "ofsCr": 429.07,
       "listingPrice": null,
       "gmp": 1.5,
-      "gmpUpdatedLabel": "1 Jan, 05:33 PM IST (ipo4u.in)",
+      "gmpUpdatedLabel": "1 Jan, 06:57 PM IST (ipo4u.in)",
       "gmpNote": "Peak GMP ₹18 (+6.8%) on 21 Dec; ₹1.75–₹2.75 post close across trackers.",
       "gmpHistory": [
         {
@@ -326,7 +326,7 @@
       "ofsCr": 135.0,
       "listingPrice": null,
       "gmp": 2.0,
-      "gmpUpdatedLabel": "1 Jan, 05:33 PM IST (ipo4u.in)",
+      "gmpUpdatedLabel": "1 Jan, 06:57 PM IST (ipo4u.in)",
       "gmpNote": "Muted unofficial GMP (~₹1 to ₹1.50). Watch actual listing open on 4 Jan 2027.",
       "gmpHistory": [
         {
